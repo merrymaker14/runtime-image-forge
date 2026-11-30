@@ -4,6 +4,8 @@
 
 ## 1. Импортируйте пакет
 
+Купить Runtime Image Forge можно в [Unity Asset Store](https://assetstore.unity.com/packages/tools/generative-ai/runtime-image-forge-418362).
+
 Откройте **Package Manager > My Assets**, скачайте Runtime Image Forge и импортируйте его. Файлы окажутся в `Assets/StrangeEuphoriaXR/RuntimeImageForge`, а Unity добавит зависимости — пакеты Unity Inference Engine 2.6.1 и Unity uGUI 2.5.0. После импорта один раз откроется окно **Overview**; снова открыть его можно через **Tools > Runtime Image Forge > Overview**.
 
 ## 2. Попробуйте The Ember Forge

@@ -4,6 +4,8 @@ Runtime Image Forge requiere Unity 6000.5 o posterior, Windows x64, una GPU comp
 
 ## 1. Importa el paquete
 
+Puedes conseguir Runtime Image Forge en la [Unity Asset Store](https://assetstore.unity.com/packages/tools/generative-ai/runtime-image-forge-418362).
+
 Abre **Package Manager > My Assets**, descarga Runtime Image Forge e impórtalo. Los archivos se colocan en `Assets/StrangeEuphoriaXR/RuntimeImageForge`, y Unity añade como dependencias los paquetes Unity Inference Engine 2.6.1 y Unity uGUI 2.5.0. La ventana **Overview** se abre una vez después de la importación; puedes volver a abrirla desde **Tools > Runtime Image Forge > Overview**.
 
 ## 2. Prueba The Ember Forge

@@ -4,6 +4,8 @@ Runtime Image Forge 需要 Unity 6000.5 或更新版本、Windows x64、支持 V
 
 ## 1. 导入软件包
 
+前往 [Unity 资源商店](https://assetstore.unity.com/packages/tools/generative-ai/runtime-image-forge-418362) 获取 Runtime Image Forge。
+
 打开 **Package Manager > My Assets**，下载并导入 Runtime Image Forge。文件会放在 `Assets/StrangeEuphoriaXR/RuntimeImageForge`，Unity 会添加 Unity Inference Engine 2.6.1 和 Unity uGUI 2.5.0 软件包依赖。导入后 **Overview** 窗口会自动打开一次；之后可通过 **Tools > Runtime Image Forge > Overview** 重新打开。
 
 ## 2. 试玩 The Ember Forge
